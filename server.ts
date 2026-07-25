@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
-import { runSchedulerEngine, buildComparison } from "./src/lib/scheduler/engine";
-import { InputPayload } from "./src/lib/scheduler/types";
+import { runSchedulerEngine, buildComparison } from "./src/lib/scheduler/engine.js";
+import { InputPayload } from "./src/lib/scheduler/types.js";
 
 const PORT = 3001;
 

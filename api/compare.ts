@@ -1,4 +1,4 @@
-import { buildComparison } from "../src/lib/scheduler/engine";
+import { buildComparison } from "../src/lib/scheduler/engine.js";
 
 export const config = {
   runtime: 'edge',

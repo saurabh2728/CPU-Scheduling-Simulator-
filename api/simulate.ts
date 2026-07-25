@@ -1,4 +1,4 @@
-import { runSchedulerEngine } from "../src/lib/scheduler/engine";
+import { runSchedulerEngine } from "../src/lib/scheduler/engine.js";
 
 export const config = {
   runtime: 'edge',

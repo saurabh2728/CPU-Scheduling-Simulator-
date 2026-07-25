@@ -1,9 +1,9 @@
-import { InputPayload, SchedulerResult } from "./types";
-import { createProcess } from "./utils";
-import { fcfs } from "./fcfs";
-import { sjfNonPreemptive, sjfPreemptive } from "./sjf";
-import { priorityNonPreemptive, priorityPreemptive } from "./priority";
-import { roundRobin } from "./roundRobin";
+import { InputPayload, SchedulerResult } from "./types.js";
+import { createProcess } from "./utils.js";
+import { fcfs } from "./fcfs.js";
+import { sjfNonPreemptive, sjfPreemptive } from "./sjf.js";
+import { priorityNonPreemptive, priorityPreemptive } from "./priority.js";
+import { roundRobin } from "./roundRobin.js";
 
 export function runSchedulerEngine(payload: InputPayload): SchedulerResult {
   const processes = (payload.processes || []).map(createProcess);

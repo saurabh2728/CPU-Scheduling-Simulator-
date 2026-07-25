@@ -1,5 +1,5 @@
-import { Process, SchedulerResult } from "./types";
-import { safeDivide, findMetricIndex, normalizePriority } from "./utils";
+import { Process, SchedulerResult } from "./types.js";
+import { safeDivide, findMetricIndex, normalizePriority } from "./utils.js";
 
 export function priorityNonPreemptive(processes: Process[], contextSwitchTime: number): SchedulerResult {
   const pool = processes.map(p => ({ ...p }));

@@ -1,5 +1,5 @@
-import { Process, SchedulerResult } from "./types";
-import { safeDivide } from "./utils";
+import { Process, SchedulerResult } from "./types.js";
+import { safeDivide } from "./utils.js";
 
 export function fcfs(processes: Process[], contextSwitchTime: number): SchedulerResult {
   const sortedProcesses = [...processes].sort((a, b) => a.arrivalTime - b.arrivalTime);

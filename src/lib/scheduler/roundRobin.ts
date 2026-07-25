@@ -1,5 +1,5 @@
-import { Process, SchedulerResult } from "./types";
-import { safeDivide, findMetricIndex } from "./utils";
+import { Process, SchedulerResult } from "./types.js";
+import { safeDivide, findMetricIndex } from "./utils.js";
 
 function enqueueArrivals(
   pool: Process[],

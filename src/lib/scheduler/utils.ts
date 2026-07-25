@@ -1,4 +1,4 @@
-import { Process } from "./types";
+import { Process } from "./types.js";
 
 export function safeDivide(a: number, b: number): number {
   if (b === 0) return 0;
